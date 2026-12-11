@@ -37,9 +37,6 @@ time_limit: false
 facebook: 
 instagram: 
 telephone: (808) 492-1470
-images:
-  - inside.jpg
-  - outside.jpg
 
 ---
 
