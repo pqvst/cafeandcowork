@@ -16,6 +16,7 @@ hours:
   sat: 7:30-20
   sun: 7:30-19
 wifi: 4
+speed: 10
 power: 3
 vacancy: 3
 comfort: 4
