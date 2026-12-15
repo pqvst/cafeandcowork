@@ -1,7 +1,7 @@
 ---
 added: 2026-08-08
 name: here work&coffee 台電大樓分店 ( 原 pLats )
-type: Cafe
+type: Coworking Space
 area: Da'an
 google_maps: https://maps.google.com/?cid=1729700036294641597&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
 coordinates: 25.0245400,121.5277130
