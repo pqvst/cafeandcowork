@@ -19,13 +19,13 @@ wifi: 5
 speed: 290
 power: 1
 vacancy: 3
-comfort: 3
+comfort: 4
 quiet: 3
 food: 4
 drinks: 4
 price: 4
 view: 5
-toilets: 0
+toilets: 3
 music: true
 smoking: false
 standing_tables: true
